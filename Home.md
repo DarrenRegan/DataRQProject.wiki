@@ -15,18 +15,18 @@ _**Example get**_
 `//Get request to http://localhost:3000/api/videos
 //Mongoose find to find videos
 //Execute method to either Error or list of Videos
-router.get('/videos', function(req, res){
-    //res.send('api works!');
-    console.log('Get Request for all Videos! ');
-    Video.find({})
-    .exec(function(err, videos){
-        if (err){
-            console.log("Error getting videos");
-        }else{
-            res.json(videos); //Returns JSON DATA TO http://localhost:3000/api/videos
-        }
-    })
-});
+> router.get('/videos', function(req, res){
+>     //res.send('api works!');
+>     console.log('Get Request for all Videos! ');
+>     Video.find({})
+>     .exec(function(err, videos){
+>         if (err){
+>             console.log("Error getting videos");
+>         }else{
+>             res.json(videos); //Returns JSON DATA TO http://localhost:3000/api/videos
+>         }
+>     })
+> });
 
 1. Get a number between 1-100 using first and last name
 1. Method will use charCodeAt method to return a numberI.E 'd' in Darren will return 100
