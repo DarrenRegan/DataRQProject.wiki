@@ -48,6 +48,7 @@ _**Example get using findById**_
 > });
 
 _**Example post**_
+
 Posts request to localhost:3000/api/video, follows Schema which is title, url, description
 Creates new object Video to save new information & call mongoose safe method to save to database
 
