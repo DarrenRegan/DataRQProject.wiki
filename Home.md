@@ -15,6 +15,7 @@ _**Example get**_
 `//Get request to http://localhost:3000/api/videos
 //Mongoose find to find videos
 //Execute method to either Error or list of Videos
+> 
 
 > router.get('/videos', function(req, res){
 >     console.log('Get Request for all Videos! ');
