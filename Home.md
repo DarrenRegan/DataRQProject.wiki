@@ -68,7 +68,7 @@ Creates new object Video to save new information & call mongoose safe method to 
 >     });
 > });
 
-_**Example post**_
+_**Example put**_
 
 Update Video by ID, FindByIDandUpdate updates after receiving requests using 3 forms
 
@@ -92,7 +92,7 @@ Update Video by ID, FindByIDandUpdate updates after receiving requests using 3 f
 >     );
 > });
 
-_**Example post**_
+_**Example delete**_
 
 Delete request using mongoose findByIdAndRemove
 
