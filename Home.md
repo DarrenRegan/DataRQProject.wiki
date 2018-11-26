@@ -17,12 +17,8 @@ _**Example get**_
 //Execute method to either Error or list of Videos
 > router.get('/videos', function(req, res){
 
->     //res.send('api works!');
-
 >     console.log('Get Request for all Videos! ');
-
 >     Video.find({})
-
 >     .exec(function(err, videos){
 >         if (err){
 >             console.log("Error getting videos");
