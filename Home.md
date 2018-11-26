@@ -11,6 +11,7 @@
 **Fourth Component - video-list -** Add Info Here **
 
 ***
+## Examples of get, post, put & delete
 _**Example get**_
 
 Get request to localhost:3000/api/videos
