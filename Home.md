@@ -92,7 +92,21 @@ Update Video by ID, FindByIDandUpdate updates after receiving requests using 3 f
 >     );
 > });
 
+_**Example post**_
 
+Delete request using mongoose findByIdAndRemove
+
+> router.delete('/video/:id', function(req, res){
+
+>     console.log('Deleting a Video');
+>     Video.findByIdAndRemove(req.params.id, function(err, deletedVideo){
+>         if(err){
+>             res.send('Error Deleting Video')
+>         }else{
+>             res.json(deletedVideo);
+>         }
+>     });
+> });
 
 
 
