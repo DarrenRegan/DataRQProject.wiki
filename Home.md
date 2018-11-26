@@ -4,9 +4,9 @@
 
 **First Component - home -** Home is set as the default return page**
 
-**Second Component - playlist -** **Contains Important parts of my app such as Array of Videos, onSelectVideo(),  onSubmitAddVideo(),  onUpdateVideoEvent(), onDeleteVideoEvent()** 
+**Second Component - playlist -** Contains Important parts of my app such as Array of Videos, onSelectVideo(),  onSubmitAddVideo(),  onUpdateVideoEvent(), onDeleteVideoEvent()
 
-**Third Component - video-details -** Has all EventEmitters for whenever you click or update it will handle events by subscribing to an instance**
+**Third Component - video-details -** Has all EventEmitters for whenever you click or update it will handle events by subscribing to an instance
 
 **Fourth Component - video-list -** Add Info Here **
 
