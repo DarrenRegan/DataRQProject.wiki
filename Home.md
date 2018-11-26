@@ -30,6 +30,23 @@ Get request to localhost:3000/api/videos
 >     })
 > });
 
+`//Get request for a video with an ID
+router.get('/videos/:id', function(req, res){
+    //res.send('api works!');
+    console.log('Get Request for a Video with ID');
+    Video.findById(req.params.id)//requests id from web browser
+    .exec(function(err, video){
+        if (err){
+            console.log("Error getting videos");
+        }else{
+            res.json(video); //Returns JSON DATA TO http://localhost:3000/api/videos
+        }
+    })
+});`
+
+
+
+
 1. Get a number between 1-100 using first and last name
 1. Method will use charCodeAt method to return a numberI.E 'd' in Darren will return 100
 1. This will combine firstName and lastName, convert to lowercase
