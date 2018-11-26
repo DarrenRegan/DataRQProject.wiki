@@ -16,7 +16,7 @@ _**Example get**_
 //Mongoose find to find videos
 //Execute method to either Error or list of Videos
 > 
-
+> router.get('/videos', function(req, res){
 > router.get('/videos', function(req, res){
 >     console.log('Get Request for all Videos! ');
 >     Video.find({})
