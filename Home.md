@@ -70,8 +70,7 @@ Creates new object Video to save new information & call mongoose safe method to 
 
 _**Example post**_
 
-//Update Video by ID
-//FindByIDandUpdate updates after recieving request using 3 forms
+Update Video by ID, FindByIDandUpdate updates after receiving requests using 3 forms
 
 > router.put('/video/:id', function(req, res){
 
