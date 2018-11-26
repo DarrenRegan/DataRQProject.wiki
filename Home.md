@@ -31,8 +31,8 @@ Get request to localhost:3000/api/videos
 > });
 
 > //Get request for a video with an ID
-
 > router.get('/videos/:id', function(req, res){
+
 >     //res.send('api works!');
 >     console.log('Get Request for a Video with ID');
 >     Video.findById(req.params.id)//requests id from web browser
