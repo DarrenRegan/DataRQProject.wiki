@@ -30,7 +30,7 @@ Get request to localhost:3000/api/videos
 >     })
 > });
 
-`//Get request for a video with an ID
+` //Get request for a video with an ID
 router.get('/videos/:id', function(req, res){
     //res.send('api works!');
     console.log('Get Request for a Video with ID');
@@ -42,7 +42,7 @@ router.get('/videos/:id', function(req, res){
             res.json(video); //Returns JSON DATA TO http://localhost:3000/api/videos
         }
     })
-});`
+}); `
 
 
 
