@@ -18,7 +18,6 @@ _**Example get**_
 
 > router.get('/videos', function(req, res){
 
-> router.get('/videos', function(req, res){
 >     console.log('Get Request for all Videos! ');
 >     Video.find({})
 >     .exec(function(err, videos){
