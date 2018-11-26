@@ -4,7 +4,7 @@
 
 **First Component - home -** Home is set as the default return page**
 
-**Second Component - playlist -** **A large amount of code is set here as its the main page of my app** dddddddadadadadadad
+**Second Component - playlist -** **Contains Important parts of my app such as Array of Videos, onSelectVideo(),  onSubmitAddVideo(),  onUpdateVideoEvent(), onDeleteVideoEvent(), ** 
 
 **Third Component - video-details -** Add Info Here **
 
