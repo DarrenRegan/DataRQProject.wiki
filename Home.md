@@ -17,6 +17,7 @@ Get request to localhost:3000/api/videos
 , Mongoose find to find videos
 , Execute method to either Error or list of Videos
 
+_**Example get**_
 > router.get('/videos', function(req, res){
 
 >     console.log('Get Request for all Videos! ');
@@ -30,7 +31,7 @@ Get request to localhost:3000/api/videos
 >     })
 > });
 
-> //Get request for a video with an ID
+_**Example get using findById**_
 
 > router.get('/videos/:id', function(req, res){
 
