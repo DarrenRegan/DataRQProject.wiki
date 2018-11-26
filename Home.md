@@ -2,9 +2,9 @@
 ***
 
 
-**First Component - home -** Contains ** Add Info Here ** And Info Here
+**First Component - home -** Home is set as the default return page**
 
-**Second Component - playlist -** Add Info Here ** 
+**Second Component - playlist -**A large amount of code is set here as its the main page of my app** dddddddadadadadadad
 
 **Third Component - video-details -** Add Info Here **
 
