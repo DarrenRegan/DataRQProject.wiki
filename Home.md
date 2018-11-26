@@ -43,8 +43,7 @@ _**Example get using findById**_
 >         }else{
 >             res.json(video); //Returns JSON DATA TO http://localhost:3000/api/videos
 >         }
->     })
-> });
+>     }) });
 
 _**Example post**_
 
@@ -64,8 +63,7 @@ Creates new object Video to save new information & call mongoose safe method to 
 >         }else{
 >             res.json(insertedVideo);
 >         }
->     });
-> });
+>     }); });
 
 _**Example put**_
 
@@ -88,8 +86,7 @@ Update Video by ID, FindByIDandUpdate updates after receiving requests using 3 f
 >             res.json(updatedVideo);
 >         }
 >     }
->     );
-> });
+>     ); });
 
 _**Example delete**_
 
@@ -104,8 +101,7 @@ Delete request using mongoose findByIdAndRemove
 >         }else{
 >             res.json(deletedVideo);
 >         }
->     });
-> });
+>     }); });
 
 
 
