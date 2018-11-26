@@ -8,7 +8,7 @@
 
 **Third Component - video-details -** Has all EventEmitters for whenever you click or update it will handle events by subscribing to an instance
 
-**Fourth Component - video-list -** Add Info Here 
+**Fourth Component - video-list -** Component to display List of videos
 
 ***
 ## Examples of get, post, put & delete
