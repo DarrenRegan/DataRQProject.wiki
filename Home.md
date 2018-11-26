@@ -28,8 +28,7 @@ Get request to localhost:3000/api/videos
 >         }else{
 >             res.json(videos); //Returns JSON DATA TO http://localhost:3000/api/videos
 >         }
->     })
-> });
+>     })});
 
 _**Example get using findById**_
 
