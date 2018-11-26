@@ -1,23 +1,32 @@
-**G00326934 - Mobile Applications Development Project - Darren Regan - Software Development**
+**G00326934 - Data Representation & Querying Project - Darren Regan - Software Development Group C**
 ***
 
 
-**First Page - Home -** Contains **Cordova Splash Screen, Two-Way Data Binding, Interpolation, Lists, Cards** and a Method that converts first+last name into a number between 1-100 using charCodeat(i)
+**First Component - home -** Contains ** Add Info Here ** And Info Here
 
-**Second Page - Weather -** Contains the Weather API + JSON stuff from **https://www.wunderground.com/weather/api/d/docs?MR=1** 
+**Second Component - playlist -** Add Info Here ** 
 
-**Third Page - Settings -** You can change City and State from here, Uses **Ionic Storage, JSON data, Data-binding, Data Persistence and Navigation back to Weather once you submit your city and state**
+**Third Component - video-details -** Add Info Here **
 
-_**Example of Number() Method**_
+**Fourth Component - video-list -** Add Info Here **
 
-`get number(){
-  const letters = (this.firstName + this.lastName).toLowerCase();
-  let sum = 0;
-  for (let i = 0; i < letters.length; i++){
-    sum += letters.charCodeAt(i);
-  }
-  return sum % 101;
-}`
+_**Example get**_
+
+`//Get request to http://localhost:3000/api/videos
+//Mongoose find to find videos
+//Execute method to either Error or list of Videos
+router.get('/videos', function(req, res){
+    //res.send('api works!');
+    console.log('Get Request for all Videos! ');
+    Video.find({})
+    .exec(function(err, videos){
+        if (err){
+            console.log("Error getting videos");
+        }else{
+            res.json(videos); //Returns JSON DATA TO http://localhost:3000/api/videos
+        }
+    })
+});
 
 1. Get a number between 1-100 using first and last name
 1. Method will use charCodeAt method to return a numberI.E 'd' in Darren will return 100
