@@ -47,10 +47,9 @@ _**Example get using findById**_
 >     })
 > });
 
-> //Post request to http://localhost:3000/api/video
-> //Follow Video Schema title, url, description
-> //Create new object Video to save new information
-> //Call mongoose safe method to save to database
+_**Example post**_
+Posts request to localhost:3000/api/video, follows Schema which is title, url, description
+Creates new object Video to save new information & call mongoose safe method to save to database
 
 > router.post('/video', function(req, res){
 
