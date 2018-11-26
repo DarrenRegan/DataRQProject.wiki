@@ -1,0 +1,164 @@
+**G00326934 - Mobile Applications Development Project - Darren Regan - Software Development**
+***
+
+
+**First Page - Home -** Contains **Cordova Splash Screen, Two-Way Data Binding, Interpolation, Lists, Cards** and a Method that converts first+last name into a number between 1-100 using charCodeat(i)
+
+**Second Page - Weather -** Contains the Weather API + JSON stuff from **https://www.wunderground.com/weather/api/d/docs?MR=1** 
+
+**Third Page - Settings -** You can change City and State from here, Uses **Ionic Storage, JSON data, Data-binding, Data Persistence and Navigation back to Weather once you submit your city and state**
+
+_**Example of Number() Method**_
+
+`get number(){
+  const letters = (this.firstName + this.lastName).toLowerCase();
+  let sum = 0;
+  for (let i = 0; i < letters.length; i++){
+    sum += letters.charCodeAt(i);
+  }
+  return sum % 101;
+}`
+
+1. Get a number between 1-100 using first and last name
+1. Method will use charCodeAt method to return a numberI.E 'd' in Darren will return 100
+1. This will combine firstName and lastName, convert to lowercase
+1. Calculates number by Iterating over sum 0 increments by 1 loops and added letters.charCodeAt(i) to sum, so 'd' will add 100
+
+**Splash Screen**
+![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/20180503001125766.png?token=AZhqevVd3vCzgiYjzjWP0Q3J0j4VqUOvks5a847HwA%3D%3D)
+
+**Opening Home Page**
+
+![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/firstWikipage.png?token=AZhqegZG3z5yJkgvTBoaTKJfbDFQG_zAks5a8i-hwA%3D%3D)
+
+**Navbar** color set to color="primary"
+Using **Floating Inputs** for First Name and Last Name https://ionicframework.com/docs/components/#inputs
+Using **displayFormat**="DD MMM, YYYY" and **ion-datetime** to ask user for date of birth
+List ends
+`firstName = '';
+lastName = '';
+dateOfBirth = '';` are created in home.ts
+
+
+<!-- Cards https://ionicframework.com/docs/components/#cards-->
+
+After the list i used Cards to display your Full Name with 
+`<!-- Interpolation-->
+      {{firstName || 'First Name '}} {{lastName || 'Last Name'}}`
+Header size is changed using class="HeaderSize" by creating `    .HeaderSize{
+        font-size: 225%;
+    }` in home.scss
+
+I then display dateOfBirth with class="Cardsize1"
+`    <ion-card-content class="CardSize1">
+      {{dateOfBirth || 'Y/M/D'}}
+    </ion-card-content>`followed by displaying number method
+`    <ion-card-content class="CardSize1">
+      {{number || '1-100'}}
+    </ion-card-content>`
+
+
+***
+
+**Weather Tab**
+![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/WikiWeatherPage.png?token=AZhqegxVh4VVP3GBK6Y5ASDU4PFdxPByks5a85AAwA%3D%3D)
+
+**Make a Provider Called Weather, get API key from website**
+
+`export class WeatherProvider {`
+  `//fab33af1eef90798`
+  `apiKey = 'fab33af1eef90798';`
+  `url;`
+
+`  constructor(public http: HttpClient) {`
+    `console.log('Hello WeatherProvider Provider');`
+    `this.url = 'http://api.wunderground.com/api/'+this.apiKey+'/conditions/q';`
+  `}`
+
+  `getWeather(city, state){`
+    `return this.http.get(this.url+'/'+state+'/'+city+'.json')`
+  `}`
+`}`
+
+**_Example Code Icon + Location, Desc, Temp_**
+
+  `<ion-grid *ngIf="weather">` Will display nothing in tab if data not correct
+
+    `<ion-row>`
+      `<ion-col width-50 offset-25>`
+        `<h2 class="location">{{weather.display_location.full}}</h2>`
+        `<div class="icon"><img src="{{weather.icon_url}}" alt=""></div>`
+        `<h3 class="desc">{{weather.weather}}</h3>`
+        `<h1 class="temp">{{weather.temp_c}}&deg;</h1>`
+      `</ion-col>`
+    `</ion-row>`
+**Example of taking in JSON data with a Strong tab**
+
+`<strong>Humidity: </strong> {{weather.relative_humidity}}`
+
+**Code**
+
+``this.weatherProvider.getWeather(this.location.city, this.location.state).subscribe(weather => {this.weather = weather["current_observation"]; });``
+
+``  //Starts when compenents loaded`
+
+  `ionViewWillEnter(){`
+
+    `this.storage.get('location').then((val) =>{`
+      `if(val != null){`
+        `this.location = JSON.parse(val);`
+      `} else {`
+        `this.location = {` //Sets Default
+          `city: 'Miami',`
+          `state: 'FL'`
+        `}`
+      `}``
+
+***
+**Settings Tab**
+
+![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/WikiSettingsPage.png?token=AZhqenX1zW3T_-2AOSfhjrti2xowczjrks5a85NPwA%3D%3D)
+
+You can take City and State from this tab, it will use Ionic Storage and also change the data in weather tab once you press save changes.
+
+**Example Code**
+
+` <form (ngSubmit)="saveForm()">`
+
+`<ion-input [(ngModel)]="city" name="city" type="text"></ion-input>`
+
+`<ion-input [(ngModel)]="state" name="state" type="text"></ion-input>`
+
+`<button ion-button type="submit" block>Save Changes</button>`
+
+`export class SettingsPage {
+  city:string;
+  state:string;`
+
+`  **constructor(public navCtrl: NavController, private storage:Storage) {**
+
+    this.storage.get('location').then((val) =>{
+      if(val != null){
+        let location = JSON.parse(val);
+        this.city = location.city;
+        this.state = location.state;
+      } else {
+        this.city = "Miami";
+        this.state = 'FL';
+      }
+    });`
+
+`  **saveForm(){**
+
+    let location = {
+      city: this.city,
+      state: this.state
+    }
+    //console.log(location);
+    this.storage.set('location', JSON.stringify(location));
+    this.navCtrl.push(SettingsPage); **Switches to Weather Tab when you press save changes**
+import { WeatherPage } from '../weather/weather'; has to be imported in settings.ts to work
+  }
+}`
+
+
