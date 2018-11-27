@@ -1,10 +1,10 @@
 **G00326934 - Data Representation & Querying Project - Darren Regan - Software Development Group C**
 ***
 **First Install plugins you must install**
-* npm install --save express body-parser
-* npm install --save mongoose
-* npm install bootstrap@3.3.7 --save
-* npm install --save rxjs-compat
+* npm install express body-parser
+* npm install mongoose
+* npm install bootstrap@3.3.7
+* npm install rxjs-compat
 
 ***
 
