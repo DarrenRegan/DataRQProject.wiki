@@ -112,11 +112,11 @@ Delete request using mongoose findByIdAndRemove
 
 
 **Splash Screen**
-![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/20180503001125766.png?token=AZhqevVd3vCzgiYjzjWP0Q3J0j4VqUOvks5a847HwA%3D%3D)
+![]( )
 
 **Opening Home Page**
 
-![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/firstWikipage.png?token=AZhqegZG3z5yJkgvTBoaTKJfbDFQG_zAks5a8i-hwA%3D%3D)
+![]( )
 
 **Navbar** color set to color="primary"
 
@@ -130,7 +130,7 @@ Delete request using mongoose findByIdAndRemove
 ***
 
 **Weather Tab**
-![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/WikiWeatherPage.png?token=AZhqegxVh4VVP3GBK6Y5ASDU4PFdxPByks5a85AAwA%3D%3D)
+![]( )
 
 **Make a Provider Called Weather, get API key from website**
 
@@ -149,7 +149,7 @@ Delete request using mongoose findByIdAndRemove
 ***
 **Settings Tab**
 
-![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/WikiSettingsPage.png?token=AZhqenX1zW3T_-2AOSfhjrti2xowczjrks5a85NPwA%3D%3D)
+![]( )
 
 You can take City and State from this tab, it will use Ionic Storage and also change the data in weather tab once you press save changes.
 
