@@ -6,9 +6,6 @@
 * npm install bootstrap@3.3.7 --save
 * npm install --save rxjs-compat
 
-ng serve -o
-ng build
-
 ***
 
 **First Component - home -** Home is set as the default return page
