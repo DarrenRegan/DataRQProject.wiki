@@ -105,11 +105,6 @@ Delete request using mongoose findByIdAndRemove
 
 
 
-1. Get a number between 1-100 using first and last name
-1. Method will use charCodeAt method to return a numberI.E 'd' in Darren will return 100
-1. This will combine firstName and lastName, convert to lowercase
-1. Calculates number by Iterating over sum 0 increments by 1 loops and added letters.charCodeAt(i) to sum, so 'd' will add 100
-
 **Splash Screen**
 ![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/20180503001125766.png?token=AZhqevVd3vCzgiYjzjWP0Q3J0j4VqUOvks5a847HwA%3D%3D)
 
