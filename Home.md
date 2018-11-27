@@ -7,10 +7,13 @@
 * npm install bootstrap@3.3.7 --save
 * npm install --save rxjs-compat
 
-**First Install plugins you must install**
+**To start the server+client**
 
-ng serve -o
-node server **(NOT node server.js)**
+1. * ng build
+
+2. * ng serve -o
+
+3. * node server **(NOT node server.js)**
 
 ***
 
