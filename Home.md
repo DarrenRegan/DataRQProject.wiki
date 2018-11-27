@@ -9,11 +9,11 @@
 
 **To start the server+client**
 
-1. * ng build
+1.  ng build
 
-2. * ng serve -o
+2.  ng serve -o
 
-3. * node server **(NOT node server.js)**
+3.  node server **(NOT node server.js)**
 
 ***
 
