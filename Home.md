@@ -119,30 +119,12 @@ Delete request using mongoose findByIdAndRemove
 ![](https://raw.githubusercontent.com/DarrenRegan/G00326934/master/Images/firstWikipage.png?token=AZhqegZG3z5yJkgvTBoaTKJfbDFQG_zAks5a8i-hwA%3D%3D)
 
 **Navbar** color set to color="primary"
-Using **Floating Inputs** for First Name and Last Name https://ionicframework.com/docs/components/#inputs
-Using **displayFormat**="DD MMM, YYYY" and **ion-datetime** to ask user for date of birth
-List ends
-`firstName = '';
-lastName = '';
-dateOfBirth = '';` are created in home.ts
+
 
 
 <!-- Cards https://ionicframework.com/docs/components/#cards-->
 
-After the list i used Cards to display your Full Name with 
-`<!-- Interpolation-->
-      {{firstName || 'First Name '}} {{lastName || 'Last Name'}}`
-Header size is changed using class="HeaderSize" by creating `    .HeaderSize{
-        font-size: 225%;
-    }` in home.scss
 
-I then display dateOfBirth with class="Cardsize1"
-`    <ion-card-content class="CardSize1">
-      {{dateOfBirth || 'Y/M/D'}}
-    </ion-card-content>`followed by displaying number method
-`    <ion-card-content class="CardSize1">
-      {{number || '1-100'}}
-    </ion-card-content>`
 
 
 ***
@@ -152,54 +134,17 @@ I then display dateOfBirth with class="Cardsize1"
 
 **Make a Provider Called Weather, get API key from website**
 
-`export class WeatherProvider {`
-  `//fab33af1eef90798`
-  `apiKey = 'fab33af1eef90798';`
-  `url;`
 
-`  constructor(public http: HttpClient) {`
-    `console.log('Hello WeatherProvider Provider');`
-    `this.url = 'http://api.wunderground.com/api/'+this.apiKey+'/conditions/q';`
-  `}`
-
-  `getWeather(city, state){`
-    `return this.http.get(this.url+'/'+state+'/'+city+'.json')`
-  `}`
-`}`
 
 **_Example Code Icon + Location, Desc, Temp_**
 
-  `<ion-grid *ngIf="weather">` Will display nothing in tab if data not correct
 
-    `<ion-row>`
-      `<ion-col width-50 offset-25>`
-        `<h2 class="location">{{weather.display_location.full}}</h2>`
-        `<div class="icon"><img src="{{weather.icon_url}}" alt=""></div>`
-        `<h3 class="desc">{{weather.weather}}</h3>`
-        `<h1 class="temp">{{weather.temp_c}}&deg;</h1>`
-      `</ion-col>`
-    `</ion-row>`
 **Example of taking in JSON data with a Strong tab**
 
-`<strong>Humidity: </strong> {{weather.relative_humidity}}`
+
 
 **Code**
 
-``this.weatherProvider.getWeather(this.location.city, this.location.state).subscribe(weather => {this.weather = weather["current_observation"]; });``
-
-``  //Starts when compenents loaded`
-
-  `ionViewWillEnter(){`
-
-    `this.storage.get('location').then((val) =>{`
-      `if(val != null){`
-        `this.location = JSON.parse(val);`
-      `} else {`
-        `this.location = {` //Sets Default
-          `city: 'Miami',`
-          `state: 'FL'`
-        `}`
-      `}``
 
 ***
 **Settings Tab**
