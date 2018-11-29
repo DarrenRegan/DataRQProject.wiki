@@ -13,7 +13,7 @@
 
 2.  ng serve -o
 
-3.  node server **(NOT node server.js)**
+3.  node server.js
 
 ***
 
