@@ -40,6 +40,8 @@
 
 **Step 4 - Add a Video**
 
+Make sure you input a video with the embed/ tag instead of /watch?v= otherwise it won't display properly
+
 ![Add Video](https://raw.githubusercontent.com/DarrenRegan/DataRQProject/master/Angular%20PROJECTR%20IMAGES/fourth_image_add_vvideo.png?token=AZhqekZBhYLTqHdQp_wkKC1ZUJkfVg53ks5cDYg6wA%3D%3D)
 
 
