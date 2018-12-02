@@ -32,7 +32,7 @@
 
 ***
 
-**Step 3 - Click on any Video on the Right List**
+**Step 3 - Video should display, Open up console to see the JSON data of video**
 
 ![Third Image](https://raw.githubusercontent.com/DarrenRegan/DataRQProject/master/Angular%20PROJECTR%20IMAGES/Third_image_loading_video.png?token=AZhqemfFj9t_oejvs_6dZKxmPH8lRtePks5cDYe2wA%3D%3D)
 
