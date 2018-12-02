@@ -17,6 +17,12 @@
 3.  node server.js
 
 ***
+![Click on Playlist to Begin](https://raw.githubusercontent.com/DarrenRegan/DataRQProject/master/Angular%20PROJECTR%20IMAGES/First_Image_Enter_App.png?token=AZhqetXIX55RJ6GXH1Y7p8iRVUHQL7xcks5cDYabwA%3D%3D)
+
+
+
+
+
 
 **First Component - home -** Home is set as the default return page
 
