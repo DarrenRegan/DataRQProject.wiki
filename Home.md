@@ -7,7 +7,6 @@
 * npm install --save mongoose
 * npm install bootstrap@3.3.7 --save
 * npm install --save rxjs-compat
-* npm install --save @angular/material @angular/cdk @angular/animations
 
 **To start the server+client**
 
