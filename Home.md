@@ -49,6 +49,8 @@ Make sure you input a video with the **embed/** tag instead of **/watch?v=** oth
 
 **Step 5 - Update & Delete Video**
 
+Click on Bold title to edit it, enter your details and choose update or delete
+
 ![Add/Remove](https://raw.githubusercontent.com/DarrenRegan/DataRQProject/master/Angular%20PROJECTR%20IMAGES/Fifth_image_Add_Delete_video.png?token=AZhqepbIHCk1hIJ2s5jKjpuYWz_0c6jEks5cDYl8wA%3D%3D)
 
 
