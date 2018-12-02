@@ -41,7 +41,8 @@
 **Step 4 - Add a Video**
 
 Make sure you input a video with the **embed/** tag instead of **/watch?v=** otherwise it won't display properly
-Example for you :  https://www.youtube.com/embed/lMNrmDUJ3GY
+
+**Example for you :  https://www.youtube.com/embed/lMNrmDUJ3GY**
 
 ![Add Video](https://raw.githubusercontent.com/DarrenRegan/DataRQProject/master/Angular%20PROJECTR%20IMAGES/fourth_image_add_vvideo.png?token=AZhqekZBhYLTqHdQp_wkKC1ZUJkfVg53ks5cDYg6wA%3D%3D)
 
@@ -52,6 +53,8 @@ Example for you :  https://www.youtube.com/embed/lMNrmDUJ3GY
 
 Click on Bold title to edit it, enter your details and choose update or delete.
 Remember to have embed/ instead of watch?v= in your URL
+
+**Example for you :  https://www.youtube.com/embed/eesqK59rhGA**
 
 ![Add/Remove](https://raw.githubusercontent.com/DarrenRegan/DataRQProject/master/Angular%20PROJECTR%20IMAGES/Fifth_image_Add_Delete_video.png?token=AZhqepbIHCk1hIJ2s5jKjpuYWz_0c6jEks5cDYl8wA%3D%3D)
 
