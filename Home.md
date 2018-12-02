@@ -2,6 +2,7 @@
 ***
 **First Install plugins you must install**
 
+* npm install @angular/cli
 * npm install --save express body-parser
 * npm install --save mongoose
 * npm install bootstrap@3.3.7 --save
