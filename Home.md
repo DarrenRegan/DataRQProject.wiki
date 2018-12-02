@@ -1,6 +1,6 @@
 **G00326934 - Data Representation & Querying Project - Darren Regan - Software Development Group C**
 ***
-**First Install plugins you must install**
+**First plugins you must install**
 
 * npm install @angular/cli
 * npm install --save express body-parser
