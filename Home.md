@@ -17,7 +17,7 @@
 3.  node server.js
 
 ***
-**# User Guide**
+# User Guide
 
 
 **Step 1 - Click on Playlist**
